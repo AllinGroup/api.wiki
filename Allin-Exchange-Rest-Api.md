@@ -1,6 +1,6 @@
 **api访问root地址:**
 
-https://api.3658.net
+https://www.a.top/api/
 
 **1.现货行情接口**
 
